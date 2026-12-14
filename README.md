@@ -1,19 +1,37 @@
- 🛒 **E-commerce Business Analysis | SQL Project**
+# Sales Database Analysis Using SQL Server
 
-I'm excited to share my E-commerce Business Analysis project, developed using Microsoft SQL Server. The goal was to explore business data and understand customer purchasing behaviour, product performance, order trends, and revenue growth.
+Developed a Sales Database Analysis project using Microsoft SQL Server to understand how sales-related data can be organized, managed, and analysed through SQL. The project focuses on working with customer details, product information, and order records while applying different SQL concepts to explore and manage business data.
 
-**Key Highlights:**
-- Designed a relational database using Primary Keys and Foreign Keys.
-- Analysed customer purchasing patterns and top customers.
-- Evaluated product and category-wise sales performance.
-- Explored monthly revenue trends and business growth.
-- Applied SQL concepts such as JOINs, CTEs, Subqueries, and Window Functions.
+### Key Project Highlights
 
-**Tools & Technologies:** Microsoft SQL Server | SQL
+**1. Database Creation & Management**
+- Created a database named `SalesManagement`.
+- Designed three tables: Customers, Products, and Orders.
+- Used Primary Keys and IDENTITY properties to manage records.
 
-This project helped me strengthen my SQL skills and gain practical experience in solving business-related questions through data analysis.
+**2. Data Exploration & Filtering**
+- Retrieved and filtered records using SELECT and WHERE clauses.
+- Applied DISTINCT, TOP, ORDER BY, LIKE, IN, and BETWEEN.
+- Used GROUP BY and HAVING to organize and filter grouped results.
 
-🔗 **GitHub Repository:**  
-https://github.com/chiraggoel211/E_commerce_Business_Project
+**3. Aggregate Functions**
+- Applied SUM(), COUNT(), AVG(), MIN(), and MAX().
+- Performed calculations to understand product pricing and stock information.
 
-#SQL #DataAnalytics #EcommerceAnalysis #MicrosoftSQLServer #BusinessAnalysis #LearningByDoing
+**4. Joins & Data Analysis**
+- Used INNER JOIN, LEFT JOIN, and RIGHT JOIN.
+- Combined customer, product, and order information to explore related records.
+
+**5. Data Modification & Management**
+- Practised UPDATE, ALTER, DELETE, DROP, and TRUNCATE statements.
+- Explored different ways to modify database structures and records.
+
+### Tools & Technologies
+- Microsoft SQL Server
+- SQL
+- Relational Database Concepts
+- Data Exploration and Analysis
+
+### Learning Outcome
+
+Gained practical experience in database creation, data management, SQL querying, and combining information from multiple tables. This project helped strengthen my understanding of SQL fundamentals and their application in sales-related business scenarios.
